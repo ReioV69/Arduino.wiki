@@ -22,7 +22,7 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/39cacd8d-0518-4dda-b273-1f6b5709c566)
 
 
-5. Diood - Teeb kindlaks, et elekter liigub ainult ühes suunas, kasulik siis kui sul on motoor ja muu kõrge vooluga asjad.
+5. Diood - Teeb kindlaks, et elekter liigub ainult ühes suunas, kasulik siis kui sul on motoor ja muu kõrge vooluga asjad on ühendatud.
 ![image](https://github.com/user-attachments/assets/0253ac32-06f7-43c6-83ae-1cd3d9885364)
 
 ![image](https://github.com/user-attachments/assets/119953b9-4e32-4cbb-93ed-7b5083f8c0c5)
