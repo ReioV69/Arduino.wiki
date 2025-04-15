@@ -34,6 +34,27 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/29116bf9-53fa-4c01-a25e-aa95e9f8028e)
 
 
+7. Ledid - Need tekitavad valguse tulukesi.
+![image](https://github.com/user-attachments/assets/18b40408-8924-43d6-8191-ab4699a62b17)
+
+![image](https://github.com/user-attachments/assets/f390b118-ff9e-4ff5-822d-bc4ff9d42668)
+
+
+8. H-Sild - Juhib koormusele rakendatava pinge tavaliselt mootor
+![image](https://github.com/user-attachments/assets/70bb3532-0ae9-4477-a0f0-c05521a1e9ad)
+
+![image](https://github.com/user-attachments/assets/0fd80ef8-d505-424c-ab56-1560e2c4be6f)
+
+9. LCD - Näitab ekraani
+![image](https://github.com/user-attachments/assets/705beb91-c78f-4065-ba1c-d7258f1086b8)
+
+![image](https://github.com/user-attachments/assets/aca9a324-a719-4de1-a9b0-4c60444ed283)
+
+
+
+
+
+
 
 
 
