@@ -51,6 +51,17 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/aca9a324-a719-4de1-a9b0-4c60444ed283)
 
 
+10. Male header pins - Need lähevad naiste auku, mis on breadboardi peal
+
+![image](https://github.com/user-attachments/assets/ea88dbe1-58ec-4045-b02c-bb4094736758)
+
+
+11. Potentsiomeeter - Muutuv takisti
+![image](https://github.com/user-attachments/assets/a997348e-2428-4bf3-939a-0c054bfd4592)
+
+![image](https://github.com/user-attachments/assets/d78c0992-4206-4093-85a2-c395db2afdcd)
+
+
 
 
 
