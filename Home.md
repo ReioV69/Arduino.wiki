@@ -16,7 +16,7 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/09adaec3-d174-4645-b1c4-6a4c63fa0f5c)
 
 
-4. Dc mootor - Muudab elektrienergia mehaaniliseks energiaks.
+4. Alalisvoolumootor - Muudab elektrienergia mehaaniliseks energiaks.
 ![image](https://github.com/user-attachments/assets/5cb87724-27d7-40ce-a1ef-4acf46f4f946)
 
 ![image](https://github.com/user-attachments/assets/39cacd8d-0518-4dda-b273-1f6b5709c566)
@@ -74,7 +74,7 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/cd398b62-a2d6-41c0-83ed-ddbb595a2611)
 
 
-14 Breadboard - plaat kuhu kõik külge käib. 
+14 Arendusplaat - plaat kuhu kõik külge käib. 
 ![image](https://github.com/user-attachments/assets/5e673bee-5e73-45d8-b12a-7afc60d6179b)
 
 ![image](https://github.com/user-attachments/assets/1a22b254-eb78-4afc-bdbf-eab4512a4943)
@@ -91,23 +91,19 @@ Welcome to the Arduino wiki!
 
 ![image](https://github.com/user-attachments/assets/9ad77881-7e9d-4009-b3f1-3a0f2a8637b4)
 
-
-16. Alalisvoolumootor - Mootor
-![image](https://github.com/user-attachments/assets/91e76bde-9a1c-45ef-be48-e2bc254d42b6)
-
-![image](https://github.com/user-attachments/assets/2e420dfb-d479-4e75-868a-110d931f3966)
-
-17. Lüliti - Muudab voolu sisse või välja
+16. Lüliti - Muudab voolu sisse või välja
 ![image](https://github.com/user-attachments/assets/c311149b-2bb9-4ecf-9ecf-d811651c9f18)
 
 ![image](https://github.com/user-attachments/assets/f92691cf-7e3c-4319-87c8-a3db73dc0e7c)
 
 
-18. Servo mootor - liigub 180 kraadi.
+17. Servo mootor - liigub 180 kraadi.
 ![image](https://github.com/user-attachments/assets/f45be12c-51fe-4901-80f4-f66c4673f468)
 
 
 ![image](https://github.com/user-attachments/assets/953922b0-1769-438a-adfb-206bd13865db)
+
+18. Takisti - Takistab voolu
 
 
 
