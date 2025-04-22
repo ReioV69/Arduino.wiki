@@ -67,7 +67,7 @@ Welcome to the Arduino wiki!
 ![20250415_113535](https://github.com/user-attachments/assets/411653d3-3394-4e87-b5a8-1e6285a73bcb)
 
 
-
+13 Fototakisti - muudab takistust valgusest
 
 
 
