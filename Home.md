@@ -69,6 +69,9 @@ Welcome to the Arduino wiki!
 
 13 Fototakisti - muudab takistust valgusest
 
+![image](https://github.com/user-attachments/assets/b65631ae-69ff-46d2-b11d-d1e5486f8fae)
+
+![image](https://github.com/user-attachments/assets/cd398b62-a2d6-41c0-83ed-ddbb595a2611)
 
 
 
