@@ -40,7 +40,7 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/f390b118-ff9e-4ff5-822d-bc4ff9d42668)
 
 
-8. H-Sild - Juhib koormusele rakendatava pinge tavaliselt mootor
+8. H-Sild - Muutab mootori toite polaarsust
 ![image](https://github.com/user-attachments/assets/70bb3532-0ae9-4477-a0f0-c05521a1e9ad)
 
 ![image](https://github.com/user-attachments/assets/0fd80ef8-d505-424c-ab56-1560e2c4be6f)
