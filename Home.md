@@ -103,7 +103,11 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/f92691cf-7e3c-4319-87c8-a3db73dc0e7c)
 
 
+18. Servo mootor - liigub 180 kraadi.
+![image](https://github.com/user-attachments/assets/f45be12c-51fe-4901-80f4-f66c4673f468)
 
+
+![image](https://github.com/user-attachments/assets/953922b0-1769-438a-adfb-206bd13865db)
 
 
 
