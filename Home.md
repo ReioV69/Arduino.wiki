@@ -74,6 +74,37 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/cd398b62-a2d6-41c0-83ed-ddbb595a2611)
 
 
+14 Breadboard - plaat kuhu kõik külge käib. 
+![image](https://github.com/user-attachments/assets/5e673bee-5e73-45d8-b12a-7afc60d6179b)
+
+![image](https://github.com/user-attachments/assets/1a22b254-eb78-4afc-bdbf-eab4512a4943)
+
+
+15. RGB LED - Muudab värve
+![image](https://github.com/user-attachments/assets/dc49eaf8-a31a-4ef9-aae8-4843e4ca13ea)
+
+![image](https://github.com/user-attachments/assets/bace73ec-7daa-4917-b190-516f88a044c5)
+
+
+15. Aku - annab elektrit seadmetele
+![image](https://github.com/user-attachments/assets/00010aeb-6f1d-4d6c-b37e-99642adffe0b)
+
+![image](https://github.com/user-attachments/assets/9ad77881-7e9d-4009-b3f1-3a0f2a8637b4)
+
+
+16. Alalisvoolumootor - Mootor
+![image](https://github.com/user-attachments/assets/91e76bde-9a1c-45ef-be48-e2bc254d42b6)
+
+![image](https://github.com/user-attachments/assets/2e420dfb-d479-4e75-868a-110d931f3966)
+
+17. Lüliti - Muudab voolu sisse või välja
+![image](https://github.com/user-attachments/assets/c311149b-2bb9-4ecf-9ecf-d811651c9f18)
+
+![image](https://github.com/user-attachments/assets/f92691cf-7e3c-4319-87c8-a3db73dc0e7c)
+
+
+
+
 
 
 
