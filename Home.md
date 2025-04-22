@@ -61,7 +61,7 @@ Welcome to the Arduino wiki!
 
 ![image](https://github.com/user-attachments/assets/d78c0992-4206-4093-85a2-c395db2afdcd)
 
-12. Piezo - muudab liikumise elektriks või vastupidi
+12. Piezo - Teeb häält
 ![image](https://github.com/user-attachments/assets/9c4b56c4-42d3-47dc-a19a-d894783ada10)
 
 ![20250415_113535](https://github.com/user-attachments/assets/411653d3-3394-4e87-b5a8-1e6285a73bcb)
