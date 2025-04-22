@@ -51,7 +51,7 @@ Welcome to the Arduino wiki!
 ![image](https://github.com/user-attachments/assets/aca9a324-a719-4de1-a9b0-4c60444ed283)
 
 
-10. Male header pins - Need lähevad naiste auku, mis on breadboardi peal
+10. Male header pins - Need lähevad emaste auku, mis on arendusplaadi peal
 
 ![image](https://github.com/user-attachments/assets/ea88dbe1-58ec-4045-b02c-bb4094736758)
 
