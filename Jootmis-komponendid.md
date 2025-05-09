@@ -2,6 +2,7 @@
 <img src="https://github.com/user-attachments/assets/8ace5301-1e4d-46ee-898d-f276083cbe86" alt="IMG20250509090805" width="300">
 2. Jootmismasin
 <img src="https://github.com/user-attachments/assets/454c4af5-6c2b-4daf-8a1a-39b2bbf229a4" alt="IMG20250509090901" width="300">
+
 <img src="https://github.com/user-attachments/assets/920f46e1-ab92-4ae5-b6a6-0bbaa422606a" alt="IMG20250509090805" width="300">
 <img src="https://github.com/user-attachments/assets/3a9b1e71-38e7-48b1-9044-7090d0aec4cc" alt="IMG20250509090810" width="300">
 <img src="https://github.com/user-attachments/assets/ea923776-8aeb-40c0-926a-fba3c6211f0d" alt="IMG20250509090838" width="300">
