@@ -18,9 +18,9 @@
 9. Luup ja kolmaskäsi
 <img src="https://github.com/user-attachments/assets/e4774556-3f79-497d-883a-850eff63190a" alt="IMG20250509090843" width="300"><br>
 
-<img src="https://github.com/user-attachments/assets/54f250eb-6e29-4c49-9e94-c6e4b80c9d14" alt="IMG20250509090847" width="300"><br>
+
 <img src="https://github.com/user-attachments/assets/8007a709-9a8e-47b0-aa11-57dc7378396c" alt="IMG20250509090835" width="300"><br>
-<img src="https://github.com/user-attachments/assets/4d977f64-7580-404a-8f3c-ebbdda9ce683" alt="IMG20250509090837" width="300"><br>
+
 <img src="https://github.com/user-attachments/assets/9553bc01-6b4d-4023-8ea4-11755b317317" alt="IMG20250509091721" width="300"><br>
 <img src="https://github.com/user-attachments/assets/35d0eb49-0c9c-4b2e-8ee0-849573eee859" alt="IMG20250509090759" width="300"><br>
 <img src="https://github.com/user-attachments/assets/5f8c77f2-3dca-4592-a376-92759dbe1b10" alt="IMG20250509090816" width="300"><br>
