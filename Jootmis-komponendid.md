@@ -17,11 +17,12 @@
 <img src="https://github.com/user-attachments/assets/a214b913-0941-48ef-966e-e1eb9cc7dd5e" alt="IMG20250509090824" width="300"><br>
 9. Luup ja kolmaskäsi
 <img src="https://github.com/user-attachments/assets/e4774556-3f79-497d-883a-850eff63190a" alt="IMG20250509090843" width="300"><br>
-
-
+10. Sukk
 <img src="https://github.com/user-attachments/assets/8007a709-9a8e-47b0-aa11-57dc7378396c" alt="IMG20250509090835" width="300"><br>
-
+11. Jootemasina toite kaabel
 <img src="https://github.com/user-attachments/assets/9553bc01-6b4d-4023-8ea4-11755b317317" alt="IMG20250509091721" width="300"><br>
+12. Juhtmelõikamis tangid
 <img src="https://github.com/user-attachments/assets/35d0eb49-0c9c-4b2e-8ee0-849573eee859" alt="IMG20250509090759" width="300"><br>
+13. Svammid
 <img src="https://github.com/user-attachments/assets/5f8c77f2-3dca-4592-a376-92759dbe1b10" alt="IMG20250509090816" width="300"><br>
 <img src="https://github.com/user-attachments/assets/0a00ee22-9452-4eec-a747-7f55f71e581c" alt="IMG20250509090820" width="300"><br>
