@@ -1,4 +1,4 @@
-1. Tangid - Saad väiksed asju kinni võtta
+1. Pinsetid - Saad väiksed asju kinni võtta
 <img src="https://github.com/user-attachments/assets/8ace5301-1e4d-46ee-898d-f276083cbe86" alt="IMG20250509090805" width="300"><br>
 
 2. Jootmismasin - Saad soojust reguleerida
@@ -12,7 +12,7 @@
 <img src="https://github.com/user-attachments/assets/3eb771a6-52c1-4d94-ab98-3b242c69fb94" alt="IMG20250509090846" width="300"><br>
 6. Jootekolb - Sellega joodad
 <img src="https://github.com/user-attachments/assets/921d4364-56b1-42f4-bcaf-2293fe2bab20" alt="IMG20250509090859" width="300"><br>
-7. Flux - Teeb tina libedamaks ja lihtsamaks käitlemiseks.
+7. Flux, rägusti - Teeb tina libedamaks ja lihtsamaks käitlemiseks.
 <img src="https://github.com/user-attachments/assets/a214b913-0941-48ef-966e-e1eb9cc7dd5e" alt="IMG20250509090824" width="300"><br>
 8. Luup ja kolmaskäsi - Näed lähedamalt ja saad juhtmed panna kinni kätte vahele
 <img src="https://github.com/user-attachments/assets/e4774556-3f79-497d-883a-850eff63190a" alt="IMG20250509090843" width="300"><br>
