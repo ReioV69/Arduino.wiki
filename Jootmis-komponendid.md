@@ -1,5 +1,6 @@
 1. Näpitsad
 <img src="https://github.com/user-attachments/assets/8ace5301-1e4d-46ee-898d-f276083cbe86" alt="IMG20250509090805" width="300">
+
 2. Jootmismasin
 <img src="https://github.com/user-attachments/assets/454c4af5-6c2b-4daf-8a1a-39b2bbf229a4" alt="IMG20250509090901" width="300">
 
